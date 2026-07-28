@@ -1,6 +1,1 @@
-Week 2 Git Lab - Observation Notes
-test line
-feature work 
-Testing staging and commit
-Login feature notes
-checking diff
+changed for conflict demo
